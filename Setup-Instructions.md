@@ -9,9 +9,9 @@ How it works
 6. The scoreboard application will start running on an embedded tomcat web server.
 7. Open a browser window and navigate to the URL address: <http://localhost:8080/scoreboard> to display the scoreboard.
 8. Open a separate browser window and navigate to the URL address: <http://localhost:8080/scorer> to display the scoreboard controller.
-..* In order for the scoreboard and controller timers to function correctly they need to be opened in separate windows and cannot be in an inactive tab.
-..* N.B. If the scoreboard or controller window is inactive the timers will be paused until the window/tab is active again.
-..* N.B Also, whilst running the application the browser window should not be refreshed or the game will be reset to the start.    
+* In order for the scoreboard and controller timers to function correctly they need to be opened in separate windows and cannot be in an inactive tab.
+* N.B. If the scoreboard or controller window is inactive the timers will be paused until the window/tab is active again.
+* N.B Also, whilst running the application the browser window should not be refreshed or the game will be reset to the start.    
 9. Position the scoreboard's display window on the large monitor/projector display for the spectators to see.
 10. If additional scoreboards or scoreboard controllers are required simply open in a new browser window.
 11. If connecting additional devices see instructions below to share the host PC or MAC 
