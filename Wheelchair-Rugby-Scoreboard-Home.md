@@ -8,4 +8,5 @@ This scoreboard has been designed and customised especially for the sport of **W
 Once started, the application can be used to display one or multiple scoreboards and controllers.
 
 [Setup Instructions](Setup Instructions)
+
 [Requirements](Requirements)
