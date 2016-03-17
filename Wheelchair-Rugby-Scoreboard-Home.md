@@ -1,6 +1,3 @@
-Wheelchair Rugby Scoreboard
-=================================================
-
 Wheelchair Rugby Scoreboard is a web based scoreboard that transforms your PC or Mac's display 
 into a professional scoreboard that can be used to keep score at games.
 
