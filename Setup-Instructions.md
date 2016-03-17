@@ -93,13 +93,9 @@ The following properties are required for EAV connection management and for spec
 
 
 ```spring.mvc.view.prefix: /WEB-INF/jsp/```
-
 ```spring.mvc.view.suffix: .jsp```
-
 ```server.tomcat.access-log-enabled=true```
-
 ```server.tomcat.access-log-pattern=%h %l %u %t "%r" %s %b %D```
-
 ```au.org.sports.wrugby.scoreboard.logFile=score.xml```
 
 ###Deployment###
