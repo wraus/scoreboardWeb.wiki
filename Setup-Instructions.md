@@ -3,7 +3,7 @@ How it works
 
 1. Download and install the Wheelchair Rugby Scoreboard application from [GitHub](https://github.com/wraus/scoreboardWeb "Wheelchair Rugby Scoreboard")
 2. Ensure you have the latest version of Java JDK installed, or download from [here](https://java.com/en/download/ "Oracle Java Download Page")
-3. Copy the executable WAR file supplied under folder *dist* to a folder on your PC or MAC.
+3. Copy the executable WAR file supplied under the [code releases](https://github.com/wraus/scoreboardWeb/releases "WRAUS Releases Download Page") section to a folder on your PC or MAC.
 4. Open a Command or Terminal window and navigate to the folder where the WAR file is installed.
 5. Type: **java -jar scoreboard.war** at the command prompt.
 6. The scoreboard application will start running on an embedded tomcat web server.
